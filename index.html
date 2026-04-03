@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<title>Registracija</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="step1">
+    <h3>Registracija - korak 1</h3>
+    <div id="err1" class="error"></div>
+    <label>Ime i prezime:
+    <input id="name1" type="text" autocomplete="name">
+    </label>
+    <div><button id="submit1">Submit</button></div>
+</section>
+
+<section id="step2" hidden>
+    <h3>Registracija - korak 2</h3>
+    <div id="err2" class="error"></div>
+    <div>Ime i prezime: <span id="show-name" class="summary-value"></span></div> 
+    <label>Email:
+    <input id="email2" type="email" autocomplete="email">
+    </label>
+    <div><button id="submit2">Submit</button></div>
+</section>
+
+<section id="step3" hidden>
+    <h3>Registracija - korak 3</h3>
+    <div id="err3" class="error"></div>
+    <div>Ime i prezime: <span id="show-name-3" class="summary-value"></span></div>
+    <div>Email: <span id="show-email-3" class="summary-value"></span></div>      
+    <br>
+    <label>
+    Prihvatam uslove registracije: <input id="accept3" type="checkbox">
+    </label>
+    <div><button id="submit3">Submit</button></div>
+</section>
+
+<section id="done" hidden>
+    <h3>Registracija - uspešna</h3>
+    <p>Hvala!</p>
+    <button id="new" class="link-style">Nova registracija</button>
+</section>
+
+<div id="progress">
+    <span id="p1">Korak 1</span> | 
+    <span id="p2">Korak 2</span> | 
+    <span id="p3">Korak 3</span> | 
+    <span id="p4">Kraj</span>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
